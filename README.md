@@ -51,7 +51,9 @@
 
 Real-time 3D with Three.js and custom GLSL shaders; [0martin.tech](https://0martin.tech) is built with them.
 
-<a href="https://github.com/Martin-mart"><img src="https://streak-stats.demolab.com?user=Martin-mart&hide_border=true&border_radius=18&background=05060c&stroke=2a2c3d&ring=8b6bff&fire=ff7a3d&currStreakNum=f1eef8&sideNums=f1eef8&currStreakLabel=b9a8ff&sideLabels=c4c7d4&dates=8a8fa3" width="100%" alt="GitHub contribution streak" /></a>
+<p align="center">
+  <a href="https://github.com/Martin-mart"><img src="https://streak-stats.demolab.com?user=Martin-mart&hide_border=true&border_radius=18&background=05060c&stroke=2a2c3d&ring=8b6bff&fire=ff7a3d&currStreakNum=f1eef8&sideNums=f1eef8&currStreakLabel=b9a8ff&sideLabels=c4c7d4&dates=8a8fa3" width="62%" alt="GitHub contribution streak" /></a>
+</p>
 
 <br/>
 
