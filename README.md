@@ -20,41 +20,24 @@
 
 ## `I` &nbsp; The Spire &nbsp;<sub>· about</sub>
 
-Full-stack developer who designs, builds and deploys production-grade web applications end to end: backend APIs, database architecture, DevOps and frontend UI. Focused on marketplace and service platforms for the Kenyan market, including M-Pesa integration, multi-role access control and performance engineering, with hands-on IT support experience in ITSM workflows and asset management.
-
-**How I work**
-
-- **Own the whole path.** Requirements, schema, API, interface, deployment and handover documentation are one piece of work.
-- **Access is architecture.** Roles and Row Level Security go into the database first; the interface is built on rules that already hold.
-- **Build for the local reality.** M-Pesa, mobile-first layouts and realtime feedback that survives patchy connections.
-- **Support is part of the product.** Uptime, clear permissions and good documentation matter as much as features.
-
-<details>
-<summary><b>Journey</b></summary>
-<br/>
-
-| When | What | Where |
-|---|---|---|
-| 2026 | BSc Information Technology | University of Embu |
-| Apr 2025 – now | IT & Technical Solutions Specialist | Freelance |
-| 2024 – 2026 | Full-Stack Developer, academic projects | University of Embu |
-| 2024 | Software Engineering Programme | Power Learn Project (PLP) |
-| 2024 | Cybersecurity Fundamentals | Professional certification |
-
-</details>
+<a href="https://0martin.tech/about"><img src="assets/spire.svg" width="100%" alt="The Spire: Martin Kariuki, full-stack developer in Nairobi. Bio, four working principles and the journey from 2024 to 2026." /></a>
 
 <br/>
 
 ## `II` &nbsp; The Archive &nbsp;<sub>· work</sub>
 
-| | Project | What it is | Built with |
-|---|---|---|---|
-| 01 | [**HoodHunt**](https://0martin.tech/work/hoodhunt) | Kenya-focused rental marketplace PWA with Tenant, Landlord and Admin roles, real-time listings and M-Pesa-ready payments | React · Supabase · Node.js · PostgreSQL |
-| 02 | [**MamaFua**](https://0martin.tech/work/mamafua) | On-demand cleaning platform for Nairobi with real-time service matching, M-Pesa payments and live job tracking | React · Supabase · M-Pesa API · Realtime |
-| 03 | [**ShambaConnect**](https://0martin.tech/work/shambaconnect) | Agricultural marketplace linking Kenyan farmers directly to buyers, with multi-vendor listings and real-time order tracking | React · Vite · Express · Supabase · M-Pesa |
-| 04 | [**IT Asset Management**](https://0martin.tech/work/it-asset-management) | Device lifecycle tracker with real-time stock alerts, audit-ready logs and role-based admin controls | PHP · MySQL · JavaScript |
-| 05 | [**Service Request Platform**](https://0martin.tech/work/service-request-platform) | ITSM-style incident logging with admin escalation, SLA-style status tracking and performance dashboards | PHP · MySQL · JavaScript |
-| 06 | [**Public Service Request System**](https://0martin.tech/work/public-service-request) | Mini eCitizen portal for Murang'a County: citizens submit requests, officials track and resolve them | React PWA · Supabase · TypeScript |
+<p>
+  <a href="https://0martin.tech/work/hoodhunt"><img src="assets/archive-01.svg" width="49%" alt="HoodHunt" /></a>
+  <a href="https://0martin.tech/work/mamafua"><img src="assets/archive-02.svg" width="49%" alt="MamaFua" /></a>
+</p>
+<p>
+  <a href="https://0martin.tech/work/shambaconnect"><img src="assets/archive-03.svg" width="49%" alt="ShambaConnect" /></a>
+  <a href="https://0martin.tech/work/it-asset-management"><img src="assets/archive-04.svg" width="49%" alt="IT Asset Management" /></a>
+</p>
+<p>
+  <a href="https://0martin.tech/work/service-request-platform"><img src="assets/archive-05.svg" width="49%" alt="Service Request Platform" /></a>
+  <a href="https://0martin.tech/work/public-service-request"><img src="assets/archive-06.svg" width="49%" alt="Public Service Request System" /></a>
+</p>
 
 <br/>
 
@@ -67,6 +50,8 @@ Full-stack developer who designs, builds and deploys production-grade web applic
 </p>
 
 Real-time 3D with Three.js and custom GLSL shaders; [0martin.tech](https://0martin.tech) is built with them.
+
+<a href="https://github.com/Martin-mart"><img src="https://streak-stats.demolab.com?user=Martin-mart&hide_border=true&border_radius=18&background=05060c&stroke=2a2c3d&ring=8b6bff&fire=ff7a3d&currStreakNum=f1eef8&sideNums=f1eef8&currStreakLabel=b9a8ff&sideLabels=c4c7d4&dates=8a8fa3" width="100%" alt="GitHub contribution streak" /></a>
 
 <br/>
 
